@@ -1,17 +1,41 @@
-Casos de prueba para la clase Integer
-Método: public static int parseInt(String s)
-Caso de prueba 1
-Objetivo del caso de prueba: Verificar que el método parseInt puede convertir correctamente una cadena de caracteres que representa un número entero.
+## Casos de prueba para las funciones testStringNullCheck y isNotNull
+
+### Función: testStringNullCheck
+
+**Caso de prueba 1**
+
+Objetivo del caso de prueba: Verificar que la función `testStringNullCheck` devuelve `true` para una cadena no nula.
 
 Pasos:
 
-Llamar al método parseInt con la cadena de caracteres "123".
-Resultado esperado: El método devuelve el número entero 123.
+1. Llamar a `testStringNullCheck` con una cadena no nula.
+2. Resultado esperado: La función devuelve `true`.
 
-Caso de prueba 2
-Objetivo del caso de prueba: Verificar que el método parseInt lanza una excepción NumberFormatException cuando se le pasa una cadena de caracteres que no representa un número entero.
+**Caso de prueba 2**
+
+Objetivo del caso de prueba: Verificar que la función `testStringNullCheck` devuelve `false` para una cadena nula.
 
 Pasos:
 
-Llamar al método parseInt con la cadena de caracteres "abc".
-Resultado esperado: Se lanza una excepción NumberFormatException.
+1. Llamar a `testStringNullCheck` con una cadena nula.
+2. Resultado esperado: La función devuelve `false`.
+
+### Función: isNotNull
+
+**Caso de prueba 1**
+
+Objetivo del caso de prueba: Verificar que la función `isNotNull` devuelve `true` para un objeto no nulo.
+
+Pasos:
+
+1. Llamar a `isNotNull` con un objeto no nulo.
+2. Resultado esperado: La función devuelve `true`.
+
+**Caso de prueba 2**
+
+Objetivo del caso de prueba: Verificar que la función `isNotNull` devuelve `false` para un objeto nulo.
+
+Pasos:
+
+1. Llamar a `isNotNull` con un objeto nulo.
+2. Resultado esperado: La función devuelve `false`.
